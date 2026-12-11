@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فِهرِس — محرّك بحث عربي</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="logo" aria-hidden="true">ف</span>
+      <span>
+        <strong>فِهرِس</strong>
+        <small>محرّك بحث عربي مبني من الصفر</small>
+      </span>
+    </a>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <form class="search" id="search-form" autocomplete="off">
+    <input id="q" name="q" type="search" placeholder="ابحث في ١٢٠ مقالة… مثال: الاهرامات، مترو القاهرة، تلوث الهواء" aria-label="كلمة البحث" autofocus>
+    <button type="submit">ابحث</button>
+  </form>
+
+  <p class="hints">
+    <span>«<b>عبارة</b>» للبحث عن عبارة متصلة</span>
+    <span><b>*</b> في آخر الكلمة للبحث بالبادئة</span>
+    <span><b>+</b> لإلزام كل الكلمات</span>
+  </p>
+
+  <section id="meta" class="meta" hidden></section>
+  <section id="results" class="results" aria-live="polite"></section>
+  <section id="empty" class="empty">
+    <p>اكتب كلمة وابدأ. المحرّك يوحّد الهمزات والتاء المربوطة والتشكيل قبل المطابقة، فـ«الاهرامات» و«الأهرامات» نتيجة واحدة.</p>
+  </section>
+</main>
+
+<article id="reader" class="reader" hidden>
+  <div class="reader-inner">
+    <button class="close" id="close-reader" aria-label="إغلاق">×</button>
+    <h2 id="reader-title"></h2>
+    <p class="reader-link"><a id="reader-url" href="#" target="_blank" rel="noopener">المصدر الأصلي</a></p>
+    <div id="reader-body" class="reader-body"></div>
+  </div>
+</article>
+
+<footer class="wrap foot">
+  <span>فِهرِس · فهرس مقلوب بمواضع الكلمات · ترتيب BM25 · بايثون بلا اعتماديات</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
